@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "build_date_nz": "2026-11-30",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "requirements_sha256": "ac685f8d6b1b73c0d679255591cc68d5d01c359c993e246ad0ab84aa68e02fd2",
+  "steps": [
+    {
+      "command": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "actual_output": "No broken requirements found."
+    },
+    {
+      "command": [
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "actual_output": "..............................                                           [100%]\n30 passed in 5.34s"
+    },
+    {
+      "command": [
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "scripts",
+        "run_pipeline.py"
+      ],
+      "exit_code": 0,
+      "actual_output": "All checks passed!"
+    },
+    {
+      "command": [
+        "scripts/verify_delivery.py"
+      ],
+      "exit_code": 0,
+      "actual_output": "{\n  \"status\": \"PASS\",\n  \"workbook_cells_compared\": 1106,\n  \"workbook_sheets\": [\n    \"How_To_Use\",\n    \"Questions\",\n    \"Live_Coding\",\n    \"Case_Scenarios\",\n    \"STAR_Stories\",\n    \"Sources\"\n  ],\n  \"questions\": 69,\n  \"guide_pages\": 42,\n  \"brief_pages\": 1,\n  \"all_pdf_content_found\": true,\n  \"exercises\": [\n    {\n      \"id\": \"LC01\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC02\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC03\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC04\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC05\",\n      \"status\": \"PASS\",\n      \"actual\": 0.038095056572169037\n    },\n    {\n      \"id\": \"LC06\",\n      \"status\": \"PASS\",\n      \"actual\": true\n    },\n    {\n      \"id\": \"LC07\",\n      \"status\": \"PASS\",\n      \"actual\": 2395.0524421360997\n    },\n    {\n      \"id\": \"LC08\",\n      \"status\": \"PASS\",\n      \"actual\": true\n    },\n    {\n      \"id\": \"LC09\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC10\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC11\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC12\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    }\n  ],\n  \"xlsx_sha256\": \"66619723164f8d7efdfc2cd96a492e19a9f5577ffd9bb424d98dc682873bbdeb\",\n  \"guide_sha256\": \"3958ec1491431a64a7b943ddd4ab06be4cfb20742b2f9e121c604fb7bc312433\",\n  \"native_powerbi_status\": \"USER-VERIFIED - pending\"\n}"
+    }
+  ],
+  "native_sqlserver": "PASS",
+  "native_powerbi": "USER-VERIFIED - pending",
+  "manual_visual_review": "All six workbook tabs and every guide page rendered/reviewed; one-page brief reviewed",
+  "evidence_files": [
+    "clean_run_verification",
+    "duckdb_verification",
+    "sqlserver_verification",
+    "delivery_verification",
+    "run_manifest"
+  ]
+}

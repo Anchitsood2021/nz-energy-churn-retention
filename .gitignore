@@ -1,0 +1,25 @@
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+data/raw/
+*.duckdb*
+logs/
+tmp/
+**/.pbi/
+**/localSettings.json
+**/cache.abf
+outputs/project3/*.zip
+outputs/project3/*.sha256
+outputs/project3/*.inspect.ndjson
+
+# Large reproducible intermediates are included in the full release archive.
+data/processed/features.csv
+data/processed/stg_monthly.csv
+*.pem
+*.key

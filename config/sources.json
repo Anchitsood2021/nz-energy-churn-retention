@@ -1,0 +1,41 @@
+[
+  {
+    "name": "EA monthly national switching context",
+    "url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/R_SwT_C?_rsdr=ALL&_si=v%7C4",
+    "resolved_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/R_SwT_C?_rsdr=ALL&_si=v%7C4",
+    "retrieved_date_nz": "2026-11-30",
+    "file": "data/source_switching.csv",
+    "bytes": 22989,
+    "sha256": "320546d37e160c7d91ec960a870c2d56fd5c091f62ee513184b5852ebf0bb04e",
+    "rows": 274,
+    "metadata": [
+      "Switching trends",
+      "",
+      "From www.emi.ea.govt.nz provided by the Electricity Authority (New Zealand)",
+      "Run at: 20261130210025",
+      "",
+      "Parameters",
+      "Date range,01 Jan 2004 - 31 Oct 2026",
+      "Region type,New Zealand",
+      "Market segment,All ICPs",
+      "Switch type,All switches (combined)",
+      ""
+    ],
+    "columns": [
+      "Month start",
+      "Month end",
+      "Region ID",
+      "Region",
+      "Switch type",
+      "Average ICPs",
+      "Switches",
+      "Switch rate (%)",
+      "Switches (12 months rolling)",
+      "Switch rate (% 12 months rolling)"
+    ],
+    "licence": "CC BY 4.0 unless an item-specific exception applies",
+    "licence_url": "https://www.emi.ea.govt.nz/LegalInformation",
+    "attribution": "www.emi.ea.govt.nz provided by the Electricity Authority (New Zealand)",
+    "use": "Separate public market context only; not individual churn labels or a campaign response estimate"
+  }
+]

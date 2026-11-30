@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "raw_monthly_rows": 482066,
+  "clean_monthly_rows": 482011,
+  "quarantined_rows": 18,
+  "exact_duplicates_removed": 37,
+  "unknown_kwh_retained": 5759,
+  "conflicting_keys": 0,
+  "treatment": "Quarantine invalid/orphan rows; remove exact duplicates; retain missing kWh, impute inside training pipeline."
+}

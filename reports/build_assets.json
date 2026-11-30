@@ -1,0 +1,5 @@
+{
+  "tables": 15,
+  "native_powerbi": "USER-VERIFIED - pending",
+  "workbook_authoring": "scripts/build_interview_workbook.mjs"
+}

@@ -1,0 +1,4 @@
+model,is_champion
+prevalence,0
+logistic,1
+tree,0

@@ -1,0 +1,25 @@
+{
+  "project": 3,
+  "date_nz": "2026-11-30",
+  "status": "PASS (user-reported)",
+  "scope": "All 12 steps in the Project 3 native Power BI verification checklist",
+  "user_statement": "All checks passed. Create a new repo on GitHub and push all the relevant files and code and output on GitHub Repo. Confirm once done and proceed to start project 4.",
+  "checks": [
+    {"step": 1, "check": "PBIP opens and pages are present", "status": "PASS (user-reported)"},
+    {"step": 2, "check": "Apply changes and refresh", "status": "PASS (user-reported)"},
+    {"step": 3, "check": "National headline cards", "status": "PASS (user-reported)"},
+    {"step": 4, "check": "Imported and calculated table row counts", "status": "PASS (user-reported)"},
+    {"step": 5, "check": "Auckland filtering and reset", "status": "PASS (user-reported)"},
+    {"step": 6, "check": "Targeting and drill-through", "status": "PASS (user-reported)"},
+    {"step": 7, "check": "Tooltips, metric parameter and bookmarks", "status": "PASS (user-reported)"},
+    {"step": 8, "check": "Fixed model performance metrics", "status": "PASS (user-reported)"},
+    {"step": 9, "check": "Exact measures and fiscal-year calculations", "status": "PASS (user-reported)"},
+    {"step": 10, "check": "Three regional-security test identities", "status": "PASS (user-reported)"},
+    {"step": 11, "check": "Public EA national context", "status": "PASS (user-reported)"},
+    {"step": 12, "check": "Accessibility, save, reopen and refresh", "status": "PASS (user-reported)"}
+  ],
+  "assistant_desktop_control": false,
+  "independently_observed_by_assistant": false,
+  "individual_screenshots_supplied": false,
+  "service_publication_or_service_rls_verified": false
+}

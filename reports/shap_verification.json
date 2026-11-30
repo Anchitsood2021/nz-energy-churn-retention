@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "rows": 400,
+  "features": 29,
+  "output": "raw model log-odds",
+  "sampling": "Top 400 current candidates by selected flag then scenario expected value; not a population random sample",
+  "max_additivity_error": 8.881784197001252e-16
+}

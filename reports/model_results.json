@@ -1,0 +1,186 @@
+{
+  "champion": "logistic",
+  "cv_trials": [
+    {
+      "model": "logistic",
+      "setting": 0.1,
+      "fold_average_precision": [
+        0.15468808389601624,
+        0.13986575606395624
+      ],
+      "mean_average_precision": 0.14727691997998624
+    },
+    {
+      "model": "logistic",
+      "setting": 1.0,
+      "fold_average_precision": [
+        0.1541739269732058,
+        0.13987773227926462
+      ],
+      "mean_average_precision": 0.14702582962623523
+    },
+    {
+      "model": "tree",
+      "setting": 15,
+      "fold_average_precision": [
+        0.15339488117108047,
+        0.13868403628470832
+      ],
+      "mean_average_precision": 0.1460394587278944
+    },
+    {
+      "model": "tree",
+      "setting": 31,
+      "fold_average_precision": [
+        0.1481948816228071,
+        0.13685141589952055
+      ],
+      "mean_average_precision": 0.14252314876116384
+    }
+  ],
+  "policy_trials": [
+    {
+      "cutoff_nzd": 0.0,
+      "contacts": 488,
+      "assumption_based_validation_value_nzd": 3565.6000000000004
+    },
+    {
+      "cutoff_nzd": 5.0,
+      "contacts": 296,
+      "assumption_based_validation_value_nzd": 3529.3599999999997
+    },
+    {
+      "cutoff_nzd": 10.0,
+      "contacts": 186,
+      "assumption_based_validation_value_nzd": 2856.8699999999994
+    },
+    {
+      "cutoff_nzd": 20.0,
+      "contacts": 75,
+      "assumption_based_validation_value_nzd": 2103.18
+    },
+    {
+      "cutoff_nzd": 40.0,
+      "contacts": 19,
+      "assumption_based_validation_value_nzd": 1175.21
+    }
+  ],
+  "policy_cutoff_nzd": 0.0,
+  "splits": {
+    "train": {
+      "rows": 203637,
+      "customers": 23919,
+      "start": "2024-11-30",
+      "end": "2025-08-31",
+      "positive_labels": 13198
+    },
+    "calibration": {
+      "rows": 31832,
+      "customers": 16109,
+      "start": "2025-11-30",
+      "end": "2025-12-31",
+      "positive_labels": 1574
+    },
+    "policy": {
+      "rows": 28818,
+      "customers": 14574,
+      "start": "2026-03-31",
+      "end": "2026-04-30",
+      "positive_labels": 1265
+    },
+    "test": {
+      "rows": 26277,
+      "customers": 13277,
+      "start": "2026-07-31",
+      "end": "2026-08-31",
+      "positive_labels": 1070
+    },
+    "current": {
+      "rows": 12465,
+      "customers": 12465,
+      "start": "2026-10-31",
+      "end": "2026-10-31",
+      "positive_labels": null
+    }
+  },
+  "test_metrics": [
+    {
+      "model": "prevalence",
+      "average_precision": 0.04072002131141302,
+      "roc_auc": 0.5,
+      "brier": 0.03964229592491647,
+      "prevalence": 0.04072002131141302,
+      "capacity_contacts": 2000,
+      "precision_at_capacity": 0.038,
+      "recall_at_capacity": 0.10013175230566534,
+      "lift_at_capacity": 1.1426534914361
+    },
+    {
+      "model": "logistic",
+      "average_precision": 0.09604883297044269,
+      "roc_auc": 0.7116107786407054,
+      "brier": 0.038095056572129825,
+      "prevalence": 0.04072002131141302,
+      "capacity_contacts": 2000,
+      "precision_at_capacity": 0.1005,
+      "recall_at_capacity": 0.2648221343873518,
+      "lift_at_capacity": 3.022017786561265
+    },
+    {
+      "model": "tree",
+      "average_precision": 0.0955587566242331,
+      "roc_auc": 0.7094420070971237,
+      "brier": 0.0381108721411039,
+      "prevalence": 0.04072002131141302,
+      "capacity_contacts": 2000,
+      "precision_at_capacity": 0.1015,
+      "recall_at_capacity": 0.26745718050065875,
+      "lift_at_capacity": 3.0520876152832677
+    }
+  ],
+  "customer_cluster_bootstrap_95pct": {
+    "average_precision": [
+      0.08494066094664822,
+      0.10724213350373575
+    ],
+    "roc_auc": [
+      0.6953380479593189,
+      0.7287070461655281
+    ],
+    "brier": [
+      0.03570345590103436,
+      0.0401869247340465
+    ],
+    "prevalence": [
+      0.037875807505151994,
+      0.043195790949494654
+    ]
+  },
+  "bootstrap_repetitions": 200,
+  "test_policy_contacts": 365,
+  "test_policy_scenario_value_nzd": -314.9600000000001,
+  "current_customers": 12465,
+  "current_eligible": 10907,
+  "current_selected": 216,
+  "current_expected_value_nzd": 2395.0524421363334,
+  "sensitivity": [
+    {
+      "assumed_save_probability": 0.1,
+      "contacts": 2,
+      "expected_value_nzd": 14.860931874591785
+    },
+    {
+      "assumed_save_probability": 0.25,
+      "contacts": 216,
+      "expected_value_nzd": 2395.0524421363334
+    },
+    {
+      "assumed_save_probability": 0.4,
+      "contacts": 975,
+      "expected_value_nzd": 13971.065673652312
+    }
+  ],
+  "capacity_baseline": "Prevalence probabilities with independently seeded random ranking for top-K only; seed + 2",
+  "contact_policy": "No repeat contact within 60 days inside each simulated policy/test block. No real campaign has been run.",
+  "value_caution": "Synthetic data and assumed treatment response. No causal uplift estimate or realised savings claim."
+}

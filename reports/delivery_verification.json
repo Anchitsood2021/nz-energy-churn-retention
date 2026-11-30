@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "workbook_cells_compared": 1106,
+  "workbook_sheets": [
+    "How_To_Use",
+    "Questions",
+    "Live_Coding",
+    "Case_Scenarios",
+    "STAR_Stories",
+    "Sources"
+  ],
+  "questions": 69,
+  "guide_pages": 42,
+  "brief_pages": 1,
+  "all_pdf_content_found": true,
+  "exercises": [
+    {
+      "id": "LC01",
+      "status": "PASS",
+      "engine": "DuckDB; portable SELECT syntax also supplied for SQL Server"
+    },
+    {
+      "id": "LC02",
+      "status": "PASS",
+      "engine": "DuckDB; portable SELECT syntax also supplied for SQL Server"
+    },
+    {
+      "id": "LC03",
+      "status": "PASS",
+      "engine": "DuckDB; portable SELECT syntax also supplied for SQL Server"
+    },
+    {
+      "id": "LC04",
+      "status": "PASS",
+      "engine": "DuckDB; portable SELECT syntax also supplied for SQL Server"
+    },
+    {
+      "id": "LC05",
+      "status": "PASS",
+      "actual": 0.038095056572169037
+    },
+    {
+      "id": "LC06",
+      "status": "PASS",
+      "actual": true
+    },
+    {
+      "id": "LC07",
+      "status": "PASS",
+      "actual": 2395.0524421360997
+    },
+    {
+      "id": "LC08",
+      "status": "PASS",
+      "actual": true
+    },
+    {
+      "id": "LC09",
+      "status": "USER-VERIFIED - pending native DAX execution"
+    },
+    {
+      "id": "LC10",
+      "status": "USER-VERIFIED - pending native DAX execution"
+    },
+    {
+      "id": "LC11",
+      "status": "USER-VERIFIED - pending native DAX execution"
+    },
+    {
+      "id": "LC12",
+      "status": "USER-VERIFIED - pending native DAX execution"
+    }
+  ],
+  "xlsx_sha256": "66619723164f8d7efdfc2cd96a492e19a9f5577ffd9bb424d98dc682873bbdeb",
+  "guide_sha256": "3958ec1491431a64a7b943ddd4ab06be4cfb20742b2f9e121c604fb7bc312433",
+  "native_powerbi_status": "USER-VERIFIED - pending"
+}

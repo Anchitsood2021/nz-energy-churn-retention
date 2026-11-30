@@ -1,0 +1,59 @@
+{
+  "row_counts": {
+    "dim_date": 8491,
+    "dim_region": 16,
+    "dim_customer": 25000,
+    "dim_model": 3,
+    "fact_snapshot": 407011,
+    "fact_score": 12465,
+    "fact_evaluation": 78831,
+    "fact_metric": 3,
+    "fact_calibration": 13,
+    "fact_monitoring": 9,
+    "fact_shap": 29,
+    "fact_reason": 400,
+    "fact_market": 274,
+    "fact_event": 12535,
+    "security_user_region": 17
+  },
+  "overview": {
+    "current_customers": 12465,
+    "eligible_customers": 10907,
+    "proposed_contacts": 216,
+    "scenario_value_nzd": 2395.0524421360997,
+    "average_risk": 0.04354962906506217
+  },
+  "auckland": {
+    "region_name": "Auckland",
+    "current_customers": 4287,
+    "eligible_customers": 3734.0,
+    "selected_contacts": 73.0,
+    "mean_risk": 0.0439368225,
+    "expected_value_nzd": 945.3836994789
+  },
+  "champion_test": {
+    "model": "logistic",
+    "average_precision": 0.09604883297044269,
+    "roc_auc": 0.7116107786407054,
+    "brier": 0.038095056572129825,
+    "prevalence": 0.04072002131141302,
+    "capacity_contacts": 2000,
+    "precision_at_capacity": 0.1005,
+    "recall_at_capacity": 0.2648221343873518,
+    "lift_at_capacity": 3.022017786561265
+  },
+  "fytd_events_2026": 2109,
+  "same_dates_prior_year_events": 3975,
+  "source_latest": {
+    "date_key": 20261031,
+    "date": "2026-10-31T00:00:00.000",
+    "average_icps": 2376287,
+    "switches": 34370,
+    "switch_rate": 0.0145,
+    "rolling_12m_switches": 435363.0,
+    "rolling_12m_switch_rate": 0.1843
+  },
+  "native_status": "USER-VERIFIED \u2014 PASS (user-reported)",
+  "formula_note": "Scenario value uses selected rows only; Python and DuckDB independently agree.",
+  "verification_evidence": "reports/user_acceptance.json"
+}

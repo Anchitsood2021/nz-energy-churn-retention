@@ -1,0 +1,17 @@
+{
+  "dim_date": 8491,
+  "dim_region": 16,
+  "dim_customer": 25000,
+  "dim_model": 3,
+  "fact_snapshot": 407011,
+  "fact_score": 12465,
+  "fact_evaluation": 78831,
+  "fact_metric": 3,
+  "fact_calibration": 13,
+  "fact_monitoring": 9,
+  "fact_shap": 29,
+  "fact_reason": 400,
+  "fact_market": 274,
+  "fact_event": 12535,
+  "security_user_region": 17
+}

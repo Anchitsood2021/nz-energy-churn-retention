@@ -1,0 +1,93 @@
+// Active customers in the 31/10/2026 scoring batch.
+Current Customers =
+COUNTROWS(FactScore)
+
+// Marketing consent and no known switch notice at snapshot; not legal clearance.
+Eligible Customers =
+CALCULATE(COUNTROWS(FactScore),KEEPFILTERS(FactScore[eligible]=1))
+
+// Frozen global scenario policy. Filtering a region does not rerank contacts.
+Proposed Contacts =
+CALCULATE(COUNTROWS(FactScore),KEEPFILTERS(FactScore[selected]=1))
+
+// Expected incremental margin under assumed 25% save effectiveness, 12 months margin, NZ$30 offer and NZ$4 contact per selected customer. Not measured uplift.
+Scenario Value =
+CALCULATE(SUM(FactScore[expected_value_nzd]),KEEPFILTERS(FactScore[selected]=1))
+
+// Mean calibrated 60-day risk among current customers.
+Average Risk =
+AVERAGE(FactScore[churn_probability])
+
+// One customer only; blank for mixed-customer totals.
+Customer Risk =
+IF(HASONEVALUE(DimCustomer[customer_key]),MAX(FactScore[churn_probability]))
+
+// One-customer expected value before eligibility/policy; may be negative.
+Customer Scenario Value =
+IF(HASONEVALUE(DimCustomer[customer_key]),MAX(FactScore[expected_value_nzd]))
+
+// Actual synthetic departure events; each customer counted once.
+Observed Churn Events =
+COUNTROWS(FactEvent)
+
+// NZ fiscal year starts 1 April; as-of capped at observed outcome date.
+Churn Events FYTD =
+VAR lastDate=MIN(MAX(DimDate[date]),DATE(2026,10,31))
+VAR firstDate=DATE(YEAR(lastDate)-IF(MONTH(lastDate)<4,1,0),4,1)
+RETURN CALCULATE([Observed Churn Events],DATESBETWEEN(DimDate[date],firstDate,lastDate))
+
+// Same selected calendar dates one year earlier. Select a comparable period.
+Churn Events Prior Year =
+CALCULATE([Observed Churn Events],SAMEPERIODLASTYEAR(DimDate[date]))
+
+// Mature snapshot-level 60-day outcomes; repeat snapshots are not unique churn events.
+Snapshot Churn Rate =
+AVERAGE(FactSnapshot[churn_60d])
+
+// Mean three-prior-bill amount including 15% GST. Not total revenue.
+Monthly Mean Bill =
+AVERAGE(FactSnapshot[bill_mean_3m])
+
+// Fixed July/August untouched test average precision. Select exactly one model; region/date filters do not recompute this summary.
+Test AP =
+IF(NOT ISFILTERED(DimModel),CALCULATE(SELECTEDVALUE(FactMetric[average_precision]),DimModel[is_champion]=1),SELECTEDVALUE(FactMetric[average_precision]))
+
+// Fixed temporal test discrimination.
+Test ROC AUC =
+IF(NOT ISFILTERED(DimModel),CALCULATE(SELECTEDVALUE(FactMetric[roc_auc]),DimModel[is_champion]=1),SELECTEDVALUE(FactMetric[roc_auc]))
+
+// Fixed temporal test mean squared probability error; lower is better.
+Test Brier =
+IF(NOT ISFILTERED(DimModel),CALCULATE(SELECTEDVALUE(FactMetric[brier]),DimModel[is_champion]=1),SELECTEDVALUE(FactMetric[brier]))
+
+// Top 1,000 eligible customers per test month versus eligible prevalence. This benchmark is separate from the cost policy.
+Test Lift at Capacity =
+IF(NOT ISFILTERED(DimModel),CALCULATE(SELECTEDVALUE(FactMetric[lift_at_capacity]),DimModel[is_champion]=1),SELECTEDVALUE(FactMetric[lift_at_capacity]))
+
+// Recomputable regional test outcome rate; one row per customer-month-model.
+Test Observed Rate =
+AVERAGE(FactEvaluation[churn_60d])
+
+// Recomputable test mean probability; select one model.
+Test Mean Risk =
+AVERAGE(FactEvaluation[probability])
+
+// Numeric-feature PSI >=0.2 heuristic; not a formal statistical test.
+Drift Alerts =
+CALCULATE(COUNTROWS(FactMonitoring),FactMonitoring[alert]="Review")
+
+// Fixed training deciles with smoothing, current versus training cohort.
+Feature PSI =
+IF(HASONEVALUE(FactMonitoring[feature]),MAX(FactMonitoring[psi]))
+
+// Mean absolute raw log-odds SHAP among 400 priority candidates, not representative of all customers.
+SHAP Magnitude =
+IF(HASONEVALUE(FactShap[feature]),MAX(FactShap[mean_abs_shap_log_odds]))
+
+// EA public national ICP switch events; separate from synthetic customer departures.
+National Switches =
+SUM(FactMarket[switches])
+
+// EA published monthly rate, one month only. No regional allocation.
+National Switch Rate =
+IF(HASONEVALUE(DimDate[year_month]),MAX(FactMarket[switch_rate]))

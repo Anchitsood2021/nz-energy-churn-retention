@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "database": "NZEnergyChurnPortfolioP3",
+  "driver": "ODBC Driver 17 for SQL Server",
+  "feature_rows_compared": 407011,
+  "numeric_columns_compared": 9,
+  "auckland_procedure_contacts": 73,
+  "primary_keys": 15,
+  "trusted_foreign_keys": 14,
+  "row_counts": {
+    "dim_date": 8491,
+    "dim_customer": 25000,
+    "dim_region": 16,
+    "dim_model": 3,
+    "fact_snapshot": 407011,
+    "fact_score": 12465,
+    "fact_evaluation": 78831,
+    "fact_metric": 3,
+    "fact_calibration": 13,
+    "fact_monitoring": 9,
+    "fact_shap": 29,
+    "fact_reason": 400,
+    "fact_event": 12535,
+    "fact_market": 274,
+    "security_user_region": 17
+  },
+  "memory_strategy": "Empty-table nonclustered keys, 500-row committed inserts, 500-customer verification batches; no server settings changed"
+}

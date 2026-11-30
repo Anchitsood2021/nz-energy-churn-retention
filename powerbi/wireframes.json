@@ -1,0 +1,457 @@
+[
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Card0",
+    "position": {
+      "x": 15,
+      "y": 15,
+      "z": 0,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 0
+    },
+    "type": "card"
+  },
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Card1",
+    "position": {
+      "x": 265,
+      "y": 15,
+      "z": 1,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 1
+    },
+    "type": "card"
+  },
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Card2",
+    "position": {
+      "x": 515,
+      "y": 15,
+      "z": 2,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 2
+    },
+    "type": "card"
+  },
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Card3",
+    "position": {
+      "x": 765,
+      "y": 15,
+      "z": 3,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 3
+    },
+    "type": "card"
+  },
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Region",
+    "position": {
+      "x": 1020,
+      "y": 15,
+      "z": 4,
+      "width": 245,
+      "height": 110,
+      "tabOrder": 4
+    },
+    "type": "slicer"
+  },
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Metric",
+    "position": {
+      "x": 15,
+      "y": 140,
+      "z": 5,
+      "width": 600,
+      "height": 90,
+      "tabOrder": 5
+    },
+    "type": "slicer"
+  },
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Bar",
+    "position": {
+      "x": 15,
+      "y": 245,
+      "z": 6,
+      "width": 620,
+      "height": 450,
+      "tabOrder": 6
+    },
+    "type": "barChart"
+  },
+  {
+    "page": "Retention | synthetic scenario",
+    "visual": "Overview_Table",
+    "position": {
+      "x": 650,
+      "y": 140,
+      "z": 7,
+      "width": 615,
+      "height": 555,
+      "tabOrder": 7
+    },
+    "type": "tableEx"
+  },
+  {
+    "page": "Auckland | targeting",
+    "visual": "Targeting_Card0",
+    "position": {
+      "x": 15,
+      "y": 15,
+      "z": 0,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 0
+    },
+    "type": "card"
+  },
+  {
+    "page": "Auckland | targeting",
+    "visual": "Targeting_Card1",
+    "position": {
+      "x": 265,
+      "y": 15,
+      "z": 1,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 1
+    },
+    "type": "card"
+  },
+  {
+    "page": "Auckland | targeting",
+    "visual": "Targeting_Card2",
+    "position": {
+      "x": 515,
+      "y": 15,
+      "z": 2,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 2
+    },
+    "type": "card"
+  },
+  {
+    "page": "Auckland | targeting",
+    "visual": "Targeting_Card3",
+    "position": {
+      "x": 765,
+      "y": 15,
+      "z": 3,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 3
+    },
+    "type": "card"
+  },
+  {
+    "page": "Auckland | targeting",
+    "visual": "Targeting_Region",
+    "position": {
+      "x": 1020,
+      "y": 15,
+      "z": 4,
+      "width": 245,
+      "height": 110,
+      "tabOrder": 4
+    },
+    "type": "slicer"
+  },
+  {
+    "page": "Auckland | targeting",
+    "visual": "Targeting_Table",
+    "position": {
+      "x": 15,
+      "y": 145,
+      "z": 5,
+      "width": 1250,
+      "height": 350,
+      "tabOrder": 5
+    },
+    "type": "tableEx"
+  },
+  {
+    "page": "Auckland | targeting",
+    "visual": "Targeting_History",
+    "position": {
+      "x": 15,
+      "y": 510,
+      "z": 6,
+      "width": 1250,
+      "height": 185,
+      "tabOrder": 6
+    },
+    "type": "lineChart"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_Card0",
+    "position": {
+      "x": 15,
+      "y": 15,
+      "z": 0,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 0
+    },
+    "type": "card"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_Card1",
+    "position": {
+      "x": 265,
+      "y": 15,
+      "z": 1,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 1
+    },
+    "type": "card"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_Card2",
+    "position": {
+      "x": 515,
+      "y": 15,
+      "z": 2,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 2
+    },
+    "type": "card"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_Card3",
+    "position": {
+      "x": 765,
+      "y": 15,
+      "z": 3,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 3
+    },
+    "type": "card"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_Model",
+    "position": {
+      "x": 1020,
+      "y": 15,
+      "z": 4,
+      "width": 245,
+      "height": 110,
+      "tabOrder": 4
+    },
+    "type": "slicer"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_Metrics",
+    "position": {
+      "x": 15,
+      "y": 140,
+      "z": 5,
+      "width": 1250,
+      "height": 130,
+      "tabOrder": 5
+    },
+    "type": "tableEx"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_Drift",
+    "position": {
+      "x": 15,
+      "y": 285,
+      "z": 6,
+      "width": 620,
+      "height": 410,
+      "tabOrder": 6
+    },
+    "type": "barChart"
+  },
+  {
+    "page": "Model | fixed test results",
+    "visual": "Monitoring_SHAP",
+    "position": {
+      "x": 650,
+      "y": 285,
+      "z": 7,
+      "width": 615,
+      "height": 410,
+      "tabOrder": 7
+    },
+    "type": "barChart"
+  },
+  {
+    "page": "EA | national context",
+    "visual": "Market_Date",
+    "position": {
+      "x": 15,
+      "y": 15,
+      "z": 0,
+      "width": 1250,
+      "height": 95,
+      "tabOrder": 0
+    },
+    "type": "slicer"
+  },
+  {
+    "page": "EA | national context",
+    "visual": "Market_Switches",
+    "position": {
+      "x": 15,
+      "y": 125,
+      "z": 1,
+      "width": 1250,
+      "height": 270,
+      "tabOrder": 1
+    },
+    "type": "lineChart"
+  },
+  {
+    "page": "EA | national context",
+    "visual": "Market_Rate",
+    "position": {
+      "x": 15,
+      "y": 410,
+      "z": 2,
+      "width": 1250,
+      "height": 285,
+      "tabOrder": 2
+    },
+    "type": "lineChart"
+  },
+  {
+    "page": "Region detail",
+    "visual": "RegionDetail_Card0",
+    "position": {
+      "x": 15,
+      "y": 15,
+      "z": 0,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 0
+    },
+    "type": "card"
+  },
+  {
+    "page": "Region detail",
+    "visual": "RegionDetail_Card1",
+    "position": {
+      "x": 265,
+      "y": 15,
+      "z": 1,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 1
+    },
+    "type": "card"
+  },
+  {
+    "page": "Region detail",
+    "visual": "RegionDetail_Card2",
+    "position": {
+      "x": 515,
+      "y": 15,
+      "z": 2,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 2
+    },
+    "type": "card"
+  },
+  {
+    "page": "Region detail",
+    "visual": "RegionDetail_Card3",
+    "position": {
+      "x": 765,
+      "y": 15,
+      "z": 3,
+      "width": 240,
+      "height": 110,
+      "tabOrder": 3
+    },
+    "type": "card"
+  },
+  {
+    "page": "Region detail",
+    "visual": "RegionDetail_Region",
+    "position": {
+      "x": 1020,
+      "y": 15,
+      "z": 4,
+      "width": 245,
+      "height": 110,
+      "tabOrder": 4
+    },
+    "type": "slicer"
+  },
+  {
+    "page": "Region detail",
+    "visual": "RegionDetail_Table",
+    "position": {
+      "x": 15,
+      "y": 145,
+      "z": 5,
+      "width": 1250,
+      "height": 350,
+      "tabOrder": 5
+    },
+    "type": "tableEx"
+  },
+  {
+    "page": "Region detail",
+    "visual": "RegionDetail_History",
+    "position": {
+      "x": 15,
+      "y": 510,
+      "z": 6,
+      "width": 1250,
+      "height": 185,
+      "tabOrder": 6
+    },
+    "type": "lineChart"
+  },
+  {
+    "page": "Risk context",
+    "visual": "Tooltip_Risk",
+    "position": {
+      "x": 10,
+      "y": 10,
+      "z": 0,
+      "width": 380,
+      "height": 110,
+      "tabOrder": 0
+    },
+    "type": "card"
+  },
+  {
+    "page": "Risk context",
+    "visual": "Tooltip_Value",
+    "position": {
+      "x": 10,
+      "y": 135,
+      "z": 1,
+      "width": 380,
+      "height": 110,
+      "tabOrder": 1
+    },
+    "type": "card"
+  }
+]

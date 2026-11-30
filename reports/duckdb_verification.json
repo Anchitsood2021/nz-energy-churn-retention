@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "feature_rows_compared": 407011,
+  "numeric_columns_compared": 9,
+  "primary_keys": 15,
+  "foreign_keys": 14,
+  "regions": [
+    {
+      "region_name": "Auckland",
+      "current_customers": 4287,
+      "eligible_customers": 3734.0,
+      "selected_contacts": 73.0,
+      "mean_risk": 0.0439368225,
+      "expected_value_nzd": 945.3836994789
+    },
+    {
+      "region_name": "Bay of Plenty",
+      "current_customers": 903,
+      "eligible_customers": 788.0,
+      "selected_contacts": 15.0,
+      "mean_risk": 0.0420006073,
+      "expected_value_nzd": 101.2587250709
+    },
+    {
+      "region_name": "Canterbury",
+      "current_customers": 1505,
+      "eligible_customers": 1338.0,
+      "selected_contacts": 24.0,
+      "mean_risk": 0.0432645693,
+      "expected_value_nzd": 242.5817062441
+    },
+    {
+      "region_name": "Gisborne",
+      "current_customers": 116,
+      "eligible_customers": 98.0,
+      "selected_contacts": 4.0,
+      "mean_risk": 0.0534157179,
+      "expected_value_nzd": 31.62225615
+    },
+    {
+      "region_name": "Hawke's Bay",
+      "current_customers": 435,
+      "eligible_customers": 387.0,
+      "selected_contacts": 5.0,
+      "mean_risk": 0.0419418498,
+      "expected_value_nzd": 43.9813170858
+    },
+    {
+      "region_name": "Manawatū-Whanganui",
+      "current_customers": 564,
+      "eligible_customers": 486.0,
+      "selected_contacts": 14.0,
+      "mean_risk": 0.0469695596,
+      "expected_value_nzd": 187.9101153511
+    },
+    {
+      "region_name": "Marlborough",
+      "current_customers": 150,
+      "eligible_customers": 132.0,
+      "selected_contacts": 2.0,
+      "mean_risk": 0.0443191515,
+      "expected_value_nzd": 7.1488856324
+    },
+    {
+      "region_name": "Nelson",
+      "current_customers": 125,
+      "eligible_customers": 107.0,
+      "selected_contacts": 2.0,
+      "mean_risk": 0.0382984515,
+      "expected_value_nzd": 22.5731304302
+    },
+    {
+      "region_name": "Northland",
+      "current_customers": 499,
+      "eligible_customers": 439.0,
+      "selected_contacts": 8.0,
+      "mean_risk": 0.0415659925,
+      "expected_value_nzd": 80.5175519239
+    },
+    {
+      "region_name": "Otago",
+      "current_customers": 568,
+      "eligible_customers": 502.0,
+      "selected_contacts": 9.0,
+      "mean_risk": 0.0445013582,
+      "expected_value_nzd": 112.0400866087
+    },
+    {
+      "region_name": "Southland",
+      "current_customers": 298,
+      "eligible_customers": 249.0,
+      "selected_contacts": 3.0,
+      "mean_risk": 0.0384040973,
+      "expected_value_nzd": 24.0321004161
+    },
+    {
+      "region_name": "Taranaki",
+      "current_customers": 298,
+      "eligible_customers": 272.0,
+      "selected_contacts": 7.0,
+      "mean_risk": 0.0483096463,
+      "expected_value_nzd": 90.3286345957
+    },
+    {
+      "region_name": "Tasman",
+      "current_customers": 151,
+      "eligible_customers": 136.0,
+      "selected_contacts": 1.0,
+      "mean_risk": 0.0423019894,
+      "expected_value_nzd": 11.6338002434
+    },
+    {
+      "region_name": "Waikato",
+      "current_customers": 1223,
+      "eligible_customers": 1064.0,
+      "selected_contacts": 22.0,
+      "mean_risk": 0.0439068006,
+      "expected_value_nzd": 170.5258277849
+    },
+    {
+      "region_name": "Wellington",
+      "current_customers": 1242,
+      "eligible_customers": 1092.0,
+      "selected_contacts": 27.0,
+      "mean_risk": 0.0427752599,
+      "expected_value_nzd": 323.51460512
+    },
+    {
+      "region_name": "West Coast",
+      "current_customers": 101,
+      "eligible_customers": 83.0,
+      "selected_contacts": 0.0,
+      "mean_risk": 0.0397120482,
+      "expected_value_nzd": 0.0
+    }
+  ]
+}

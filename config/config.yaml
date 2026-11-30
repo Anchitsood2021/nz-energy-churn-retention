@@ -1,0 +1,27 @@
+project: nz-energy-churn-retention
+seed: 20261130
+customers: 25000
+history_start: '2024-08-31'
+snapshot_start: '2024-11-30'
+snapshot_end: '2026-10-31'
+outcomes_observed_through: '2026-10-31'
+horizon_days: 60
+train_end: '2025-08-31'
+calibration_start: '2025-11-30'
+calibration_end: '2025-12-31'
+policy_start: '2026-03-31'
+policy_end: '2026-04-30'
+test_start: '2026-07-31'
+test_end: '2026-08-31'
+cv_folds:
+  - {train_end: '2025-01-31', validation_start: '2025-04-30', validation_end: '2025-05-31'}
+  - {train_end: '2025-04-30', validation_start: '2025-07-31', validation_end: '2025-08-31'}
+contact_capacity: 1000
+contact_cost_nzd: 4.0
+offer_cost_nzd: 30.0
+assumed_save_probability: 0.25
+margin_horizon_months: 12
+bootstrap_repetitions: 200
+shap_sample: 400
+sqlserver: '.\SQLEXPRESS'
+sqlserver_database: NZEnergyChurnPortfolioP3

@@ -1,0 +1,30 @@
+feature,mean_abs_shap_log_odds
+numeric__logins_mean_3m,0.7634730316
+numeric__complaints_3m,0.5282095227
+numeric__bill_mean_3m,0.2973143807
+numeric__kwh_mean_3m,0.2449834737
+numeric__late_days_max_3m,0.1947010002
+numeric__contract_months_remaining,0.0852760314
+category__plan_type_Fixed,0.0426263139
+category__payment_method_Direct debit,0.0352436525
+category__payment_method_Manual,0.0297976677
+category__plan_type_Flexible,0.0278857715
+numeric__tenure_months,0.0262092542
+category__region_name_Auckland,0.0183648241
+numeric__bill_change,0.0152922236
+category__region_name_Wellington,0.0147267533
+category__region_name_Bay of Plenty,0.0082838252
+category__region_name_Canterbury,0.0064204616
+category__region_name_Southland,0.0063186393
+category__region_name_Northland,0.0044502888
+category__region_name_Otago,0.0044052579
+numeric__missing_meter_3m,0.0040601042
+category__region_name_Gisborne,0.0039955653
+category__region_name_Waikato,0.0039011539
+category__region_name_Manawatū-Whanganui,0.0036262801
+category__region_name_Marlborough,0.0013107591
+category__region_name_Hawke's Bay,0.0010052238
+category__region_name_Taranaki,0.0009879823
+category__region_name_Nelson,0.0004545449
+category__region_name_Tasman,0.0002080236
+category__region_name_West Coast,0.0000000000

@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "python": "3.12.14",
+  "sklearn": "1.7.2",
+  "seed": 20261130,
+  "features": [
+    "tenure_months",
+    "contract_months_remaining",
+    "bill_mean_3m",
+    "kwh_mean_3m",
+    "late_days_max_3m",
+    "complaints_3m",
+    "logins_mean_3m",
+    "bill_change",
+    "missing_meter_3m",
+    "plan_type",
+    "payment_method",
+    "region_name"
+  ],
+  "training_end": "2025-08-31",
+  "label_horizon_days": 60,
+  "selection": "two purged CV folds: highest mean average precision",
+  "champion": "logistic",
+  "calibration_end": "2025-12-31",
+  "policy_end": "2026-04-30",
+  "training_input_sha256": "7ce0a8b000627f4ed8bba975ff31636b625be5454ef94496e6dfb387c5f46fe0",
+  "artifact_sha256": "aed76a06b0c7c19a91845f82286eb05d5398731bc07ac4936e4cd9b472f8b154",
+  "policy_cutoff_nzd": 0.0
+}

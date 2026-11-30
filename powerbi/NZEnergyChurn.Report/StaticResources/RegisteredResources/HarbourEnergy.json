@@ -1,0 +1,24 @@
+{
+  "name": "Harbour Energy",
+  "dataColors": [
+    "#17324D",
+    "#007F86",
+    "#AD611B",
+    "#72548D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17324D",
+  "tableAccent": "#007F86",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#17324D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#334E68"
+    }
+  }
+}

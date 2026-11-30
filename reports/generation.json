@@ -1,0 +1,11 @@
+{
+  "seed": 20261130,
+  "customers": 25000,
+  "clean_monthly_rows": 482011,
+  "injected_duplicates": 37,
+  "injected_negative_kwh": 11,
+  "injected_orphans": 7,
+  "events": 12535,
+  "synthetic": true,
+  "outcomes_observed_through": "2026-10-31"
+}

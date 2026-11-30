@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "RiskTooltip",
+  "displayName": "Risk context",
+  "displayOption": "FitToPage",
+  "width": 400,
+  "height": 260,
+  "type": "Tooltip",
+  "visibility": "HiddenInViewMode",
+  "pageBinding": {
+    "name": "RiskBinding",
+    "type": "Tooltip",
+    "parameters": [
+      {
+        "name": "Region",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DimRegion"
+              }
+            },
+            "Property": "region_name"
+          }
+        }
+      }
+    ]
+  }
+}
