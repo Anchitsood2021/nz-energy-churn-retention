@@ -1,6 +1,6 @@
 # NZ Energy Customer Churn & Retention Targeting
 
-[Full release ZIP and checksums](https://github.com/Anchitsood2021/nz-energy-churn-retention/releases/tag/v1.0.0) · [Publication contents](docs/PUBLICATION.md)
+[Full release ZIP and checksums](https://github.com/Anchitsood2021/nz-energy-churn-retention/releases/latest) · [Publication contents](docs/PUBLICATION.md)
 
 **USER-VERIFIED — PASS (user-reported, 30/11/2026).** The owner confirmed all 12 native Power BI checklist steps passed. The assistant did not control Desktop or independently observe these checks. See reports/user_acceptance.json. Earlier pending labels in captured build evidence describe the state before this confirmation; repeat the checklist after material changes.
 
@@ -110,7 +110,7 @@ Notice-feed limitation: synthetic notices are derived from departures observed b
 
 ## Attribution and ownership
 
-Code and synthetic data: MIT, Anchit. Official context: www.emi.ea.govt.nz provided by the Electricity Authority (New Zealand), CC BY 4.0 subject to provider exceptions; see `config/sources.json` and `docs/SOURCES.md`. Microsoft JSON schemas retain their upstream attribution. AI-assisted portfolio work; explain and verify the implementation yourself. No co-author trailers or additional contributors are added. The public portfolio repository is [Anchitsood2021/nz-energy-churn-retention](https://github.com/Anchitsood2021/nz-energy-churn-retention); the [full release](https://github.com/Anchitsood2021/nz-energy-churn-retention/releases/tag/v1.0.0) contains raw data, intermediate outputs, the model and checksums.
+Code and synthetic data: MIT, Anchit. Official context: www.emi.ea.govt.nz provided by the Electricity Authority (New Zealand), CC BY 4.0 subject to provider exceptions; see `config/sources.json` and `docs/SOURCES.md`. Microsoft JSON schemas retain their upstream attribution. AI-assisted portfolio work; explain and verify the implementation yourself. No co-author trailers or additional contributors are added. The public portfolio repository is [Anchitsood2021/nz-energy-churn-retention](https://github.com/Anchitsood2021/nz-energy-churn-retention); the [full release](https://github.com/Anchitsood2021/nz-energy-churn-retention/releases/latest) contains raw data, intermediate outputs, the model and checksums.
 
 ## Author
 

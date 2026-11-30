@@ -3,7 +3,8 @@
   "fresh_environment": "C:/NZPortfolio/nz-energy-churn-retention\\tmp\\cleanroom-x0gedt3y\\.venv",
   "generated_data_copied": false,
   "resumed_existing_isolated_environment": true,
-  "elapsed_seconds": 48.04,
+  "execution_note": "The full pipeline completed before the conversation interruption; unchanged copied code was hash-checked before completing the remaining tests, lint and delivery checks.",
+  "completion_elapsed_seconds": 22.26,
   "steps": [
     {
       "command": [
@@ -30,7 +31,7 @@
         "run_pipeline.py"
       ],
       "exit_code": 0,
-      "output": "INFO Built 407,011 customer snapshots; 381,820 mature labels\nINFO Purged CV logistic 0.1: AP 0.1473\nINFO Purged CV logistic 1.0: AP 0.1470\nINFO Purged CV tree 15: AP 0.1460\nINFO Purged CV tree 31: AP 0.1425\nINFO Completed in 37.1 seconds\n"
+      "output": "INFO Built 407,011 customer snapshots; 381,820 mature labels\nINFO Purged CV logistic 0.1: AP 0.1473\nINFO Purged CV logistic 1.0: AP 0.1470\nINFO Purged CV tree 15: AP 0.1460\nINFO Purged CV tree 31: AP 0.1425\nINFO Completed in 176.2 seconds\n"
     },
     {
       "command": [
@@ -39,7 +40,7 @@
         "-q"
       ],
       "exit_code": 0,
-      "output": "..............................                                           [100%]\n30 passed in 4.71s\n"
+      "output": "....................................                                     [100%]\n36 passed in 11.84s\n"
     },
     {
       "command": [
@@ -59,19 +60,19 @@
         "scripts/verify_delivery.py"
       ],
       "exit_code": 0,
-      "output": "{\n  \"status\": \"PASS\",\n  \"workbook_cells_compared\": 1106,\n  \"workbook_sheets\": [\n    \"How_To_Use\",\n    \"Questions\",\n    \"Live_Coding\",\n    \"Case_Scenarios\",\n    \"STAR_Stories\",\n    \"Sources\"\n  ],\n  \"questions\": 69,\n  \"guide_pages\": 42,\n  \"brief_pages\": 1,\n  \"all_pdf_content_found\": true,\n  \"exercises\": [\n    {\n      \"id\": \"LC01\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC02\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC03\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC04\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC05\",\n      \"status\": \"PASS\",\n      \"actual\": 0.038095056572169037\n    },\n    {\n      \"id\": \"LC06\",\n      \"status\": \"PASS\",\n      \"actual\": true\n    },\n    {\n      \"id\": \"LC07\",\n      \"status\": \"PASS\",\n      \"actual\": 2395.0524421360997\n    },\n    {\n      \"id\": \"LC08\",\n      \"status\": \"PASS\",\n      \"actual\": true\n    },\n    {\n      \"id\": \"LC09\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC10\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC11\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC12\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    }\n  ],\n  \"xlsx_sha256\": \"66619723164f8d7efdfc2cd96a492e19a9f5577ffd9bb424d98dc682873bbdeb\",\n  \"guide_sha256\": \"3958ec1491431a64a7b943ddd4ab06be4cfb20742b2f9e121c604fb7bc312433\",\n  \"native_powerbi_status\": \"USER-VERIFIED - pending\"\n}\n"
+      "output": "{\n  \"status\": \"PASS\",\n  \"workbook_cells_compared\": 1106,\n  \"workbook_sheets\": [\n    \"How_To_Use\",\n    \"Questions\",\n    \"Live_Coding\",\n    \"Case_Scenarios\",\n    \"STAR_Stories\",\n    \"Sources\"\n  ],\n  \"questions\": 69,\n  \"numeric_roundoff_tolerance_absolute\": 1e-07,\n  \"numeric_roundoff_matches\": [],\n  \"guide_pages\": 42,\n  \"brief_pages\": 1,\n  \"all_pdf_content_found\": true,\n  \"exercises\": [\n    {\n      \"id\": \"LC01\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC02\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC03\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC04\",\n      \"status\": \"PASS\",\n      \"engine\": \"DuckDB; portable SELECT syntax also supplied for SQL Server\"\n    },\n    {\n      \"id\": \"LC05\",\n      \"status\": \"PASS\",\n      \"actual\": 0.038095056572169037\n    },\n    {\n      \"id\": \"LC06\",\n      \"status\": \"PASS\",\n      \"actual\": true\n    },\n    {\n      \"id\": \"LC07\",\n      \"status\": \"PASS\",\n      \"actual\": 2395.0524421360997\n    },\n    {\n      \"id\": \"LC08\",\n      \"status\": \"PASS\",\n      \"actual\": true\n    },\n    {\n      \"id\": \"LC09\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC10\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC11\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    },\n    {\n      \"id\": \"LC12\",\n      \"status\": \"USER-VERIFIED - pending native DAX execution\"\n    }\n  ],\n  \"xlsx_sha256\": \"66619723164f8d7efdfc2cd96a492e19a9f5577ffd9bb424d98dc682873bbdeb\",\n  \"guide_sha256\": \"3958ec1491431a64a7b943ddd4ab06be4cfb20742b2f9e121c604fb7bc312433\",\n  \"native_powerbi_status\": \"USER-VERIFIED - pending\"\n}\n"
     }
   ],
   "deterministic_hashes": {
-    "data\\processed\\features.csv": {
+    "data/processed/features.csv": {
       "expected": "7ce0a8b000627f4ed8bba975ff31636b625be5454ef94496e6dfb387c5f46fe0",
       "actual": "7ce0a8b000627f4ed8bba975ff31636b625be5454ef94496e6dfb387c5f46fe0"
     },
-    "data\\processed\\current_scores.csv": {
+    "data/processed/current_scores.csv": {
       "expected": "bce1bd9276c338c761ce3c2b557617efc622bb2ac838222c440640bdcdc3a5bc",
       "actual": "bce1bd9276c338c761ce3c2b557617efc622bb2ac838222c440640bdcdc3a5bc"
     },
-    "reports\\model_results.json": {
+    "reports/model_results.json": {
       "expected": "bd48be9ce63747e406f0d09ed63925278aa6de34a02200f98aa590d5a5ebee85",
       "actual": "bd48be9ce63747e406f0d09ed63925278aa6de34a02200f98aa590d5a5ebee85"
     }
@@ -79,7 +80,7 @@
   "code_hashes": {
     "src\\data.py": "e8030964a50fa566daddb4588ef7f044a1eb4fa30577a8bae56a775fb92c93c3",
     "src\\delivery.py": "a83047028a3e52be41e9b5593ba453e88804f2ced8e0299c8c6762461e704f97",
-    "src\\documentation.py": "9e2110cbfeb21cdbe55092c6a0393349a50f03933a9ffa0a5789814a0e0a4d19",
+    "src\\documentation.py": "bb8a47a6924124c47eace94cc31da7e83bf3b7dc7439ea09e3aa06a05b7f56b5",
     "src\\modelling.py": "0b132a924fa724d1db2a86d5def353667891f59fa934eceeca07715794d2a989",
     "src\\pbir_common.py": "adca35460aeccb79f6330d6022363ffb9f5d780872521a4fbff97e2f49e57ce5",
     "src\\pbir_validation.py": "e2779552ad44c83d5c45b67e56a355fe42bda2f85ddb7782d51dae37a39d627d",
@@ -89,15 +90,16 @@
     "src\\utils.py": "3b0275395441debc924ee2df4ee4f85819d470216f6f6dc9a1929b03dda23e60",
     "src\\warehouse.py": "794eecedef6a90a24e8a7bf8b5b8c65533bd34211d59a5a47ad3ac77060ea8fd",
     "src\\__init__.py": "91d3a5ed2841a5d0954a5719f989996808ab1cd71df854dd8d2953f09fb3a985",
+    "tests\\test_delivery_numbers.py": "cd0aff40042b4e7f90590076985c856fdad727fbbcb973e4a05e8283947b573a",
     "tests\\test_pipeline.py": "d3ed6a4e915e878300387cae37e5c429fd15ba460d842cf7c5ef79e6def742f5",
     "scripts\\acquire_context.py": "de4a517e36b7514bf5f2ce2d52540069ac80a29d8f4ddbd5fc74eb93b07033ea",
     "scripts\\clean_verify.py": "64685dd7a0ccab8339ea1721f41776379328e97e69df81309fe2793d955d2514",
     "scripts\\final_verify.py": "7f9d90b4550efc695b7333322274c4a62a2c3a1108555c0fd2deb99a1e2b74da",
     "scripts\\package_delivery.py": "a16bf14788b433ecb70b9b92bf2009d15bedf7671f4b79fa5530a64f905b9fe4",
     "scripts\\sql_status.py": "b8966c49cb44fb66ee305de9eaa6c5414283403525b74d62bdf654de8cf61e3b",
-    "scripts\\verify_delivery.py": "8a1f5f6bfffaf1b6a65697ef60102655ac50301142c86cf07284974b9148a4ab",
+    "scripts\\verify_delivery.py": "5a76162eaaac466983bfa50de8ddd5fb89454d182fc15020044608b1ad5ee182",
     "scripts\\verify_native_sql.py": "d232c628024fdd541b7d375ef70fb0bda1db5f7eaff89d3a011d586b73107ce8"
   },
   "native_sqlserver": "Separate local native verification",
-  "native_powerbi": "USER-VERIFIED - pending"
+  "native_powerbi": "PASS (user-reported; reports/user_acceptance.json)"
 }

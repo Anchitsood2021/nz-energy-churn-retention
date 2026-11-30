@@ -2,7 +2,7 @@
   "date_nz": "2026-11-30",
   "credential_pattern_scan": "PASS",
   "json_readback": "PASS",
-  "files_scanned": 181,
+  "files_scanned": 183,
   "normalised_path_files": [
     "powerbi/NZEnergyChurn.SemanticModel/model.bim",
     "reports/clean_run_verification.json"

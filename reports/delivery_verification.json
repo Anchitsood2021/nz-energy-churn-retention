@@ -10,6 +10,8 @@
     "Sources"
   ],
   "questions": 69,
+  "numeric_roundoff_tolerance_absolute": 1e-07,
+  "numeric_roundoff_matches": [],
   "guide_pages": 42,
   "brief_pages": 1,
   "all_pdf_content_found": true,

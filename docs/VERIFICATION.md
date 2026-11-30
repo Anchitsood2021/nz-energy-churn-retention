@@ -36,8 +36,8 @@ No broken requirements found.
 
 ```text
 python -m pytest -q
-..............................                                           [100%]
-30 passed in 5.34s
+....................................                                     [100%]
+36 passed in 15.10s
 ```
 
 ```text

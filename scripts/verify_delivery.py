@@ -18,12 +18,24 @@ def normal(value: object) -> str:
     return re.sub(r"\s+", "", str(value).replace("—", "-").replace("–", "-").replace("\u00ad", ""))
 
 
+def cell_matches(sheet: str, row: list, column: int, actual: str, expected: object) -> bool:
+    """Keep text exact; permit sub-cent floating-point noise in Python numeric exercise outputs."""
+    if actual == str(expected):
+        return True
+    numeric = r"-?\d+(?:\.\d+)?"
+    if (sheet == "Live_Coding" and column == 5 and len(row) > 1 and row[1] == "Python"
+            and re.fullmatch(numeric, actual) and re.fullmatch(numeric, str(expected))):
+        return abs(float(actual) - float(expected)) <= 1e-7
+    return False
+
+
 def verify() -> dict:
     content = json.loads((ROOT / "docs/interview_bank.json").read_text(encoding="utf-8"))
     xlsx = ROOT / "outputs/project3/Project_3_Interview_Bank.xlsx"
     pdf = ROOT / "outputs/project3/Project_3_Interview_Guide.pdf"
     ns = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
     count = 0
+    roundoff_matches = []
     with ZipFile(xlsx) as z:
         strings = []
         if "xl/sharedStrings.xml" in z.namelist():
@@ -49,7 +61,11 @@ def verify() -> dict:
                 for col, expected in enumerate(values):
                     address = chr(65 + col) + str(row)
                     actual = cells.get(address, "")
-                    assert actual == str(expected), f"{name}!{address}: cell differs"
+                    assert cell_matches(name, values, col, actual, expected), (
+                        f"{name}!{address}: cell differs: workbook={actual[:180]!r}; expected={str(expected)[:180]!r}")
+                    if actual != str(expected):
+                        roundoff_matches.append({"sheet": name, "cell": address, "workbook": actual,
+                            "regenerated": str(expected), "absolute_difference": abs(float(actual) - float(expected))})
                     count += 1
             assert len(xml.findall(".//s:tableParts/s:tablePart", ns)) == 1
     reader = PdfReader(pdf)
@@ -94,6 +110,7 @@ def verify() -> dict:
     coverage = json.loads((ROOT / "reports/dictionary_coverage.json").read_text())
     assert not coverage["missing_meanings"]
     result = {"status": "PASS", "workbook_cells_compared": count, "workbook_sheets": names, "questions": content["question_count"],
+        "numeric_roundoff_tolerance_absolute": 1e-7, "numeric_roundoff_matches": roundoff_matches,
         "guide_pages": len(reader.pages), "brief_pages": 1, "all_pdf_content_found": True, "exercises": exercised,
         "xlsx_sha256": sha256(xlsx), "guide_sha256": sha256(pdf), "native_powerbi_status": "USER-VERIFIED - pending"}
     write_json(ROOT / "reports/delivery_verification.json", result)
